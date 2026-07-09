@@ -1,0 +1,6 @@
+.DS_Store
+fs-server.js
+.claude/
+assets/raw/
+assets/sheet*.jpg
+node_modules/
